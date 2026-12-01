@@ -1,0 +1,4 @@
+# نسخ احتياطية ببيانات المحل الحقيقية، لا ترفعها
+supercash-*.json
+.DS_Store
+Thumbs.db
